@@ -1,0 +1,42 @@
+# Reference configuration for the sample-efficient DDPG quadrotor experiment.
+# The current script keeps constants inside train_sample_efficient_ddpg.py.
+# This file documents the default values and can be wired into argparse later.
+
+seed: 5
+num_envs: 256
+max_episodes: 4000
+max_steps_per_episode: 500
+obs_dim: 12
+act_dim: 3
+
+replay_size: 1000000
+batch_size: 1024
+start_training_after: 10000
+updates_per_rl_step: 4
+
+gamma: 0.99
+n_step: 3
+polyak: 0.995
+actor_lr: 0.0007
+critic_lr: 0.001
+
+initial_expl_noise: 0.18
+min_expl_noise: 0.015
+noise_decay: 0.99990
+success_noise_decay: 0.985
+
+demo_steps: 40000
+bc_pretrain_updates: 2000
+bc_batch_size: 1024
+
+prioritized_replay:
+  alpha: 0.60
+  beta_start: 0.40
+  beta_frames: 600000
+  eps: 0.0001
+
+quadrotor:
+  mass: 5.0
+  max_tilt_deg: 25.0
+  acc_noise_std: 0.08
+  gps_noise_std: 0.08

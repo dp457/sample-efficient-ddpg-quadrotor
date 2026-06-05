@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Experiment outputs
+results/checkpoints/*.pt
+results/checkpoints/*.pth
+results/logs/*.csv
+results/figures/*.png
+gpu_ddpg_quad_logs*/
+*.pt
+*.pth
+*.ckpt
+
+# Large data
+*.npy
+*.npz
+*.csv
+!results/logs/.gitkeep
+!configs/*.yaml
